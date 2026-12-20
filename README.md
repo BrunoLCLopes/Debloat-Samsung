@@ -2,6 +2,11 @@
 Peguei o Codigo do (khlam) e Atualizei pq ele nao atualiza ja faz 4 anos entao resolvi melhorar um pouco
 slk, nao da pra ficar atualizando toda vez que vou formartar nao, entao vou tentar manter o maximo de atualizado que eu consegui
 
+1- Passo, Voce precisa ativar a Depuração USB para fazer com que esses comandos funcionem perfeitamente
+<img width="354" height="588" alt="image" src="https://github.com/user-attachments/assets/ae48d6a2-65b9-4225-a77e-42453c404e9e" />
+
+
+
 ⚠️AVISO:⚠️
 Após executar esses comandos, você não poderá mais instalar aplicativos de Isolamento de Perfil (Perfil de Trabalho), como Island ou Shelter . A instalação de aplicativos de Isolamento de Perfil após a execução desses comandos fará com que o OneUI entre em um loop de travamento.
 
