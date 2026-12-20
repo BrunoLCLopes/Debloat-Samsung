@@ -2,8 +2,14 @@
 Peguei o Codigo do (khlam) e Atualizei pq ele nao atualiza ja faz 4 anos entao resolvi melhorar um pouco
 slk, nao da pra ficar atualizando toda vez que vou formartar nao, entao vou tentar manter o maximo de atualizado que eu consegui
 
-1- Passo, Voce precisa ativar a Depuração USB para fazer com que esses comandos funcionem perfeitamente
+1- Passo, Voce precisa ativar a Depuração USB para fazer com que esses comandos funcionem perfeitamente (Caso Esteja Bloqueado voce terá que desativar o Bloqueador Automatico).
 <img width="354" height="588" alt="image" src="https://github.com/user-attachments/assets/ae48d6a2-65b9-4225-a77e-42453c404e9e" />
+2- Baixe o ADB para conseguir desinstalar os Aplicativos.
+3- E por fim, para a execução dos comandos, você precisa entrar como SHELL no seu Dispositivo Android.
+<img width="641" height="363" alt="Captura de tela 2026-12-20 094905" src="https://github.com/user-attachments/assets/d99a99ad-c3dc-449e-ac8d-c4049bb1e98a" />
+
+Como Sempre, deixei tudo mastigado, apenas executar e ser feliz com seu SAMSUNG deblotado
+
 
 
 
