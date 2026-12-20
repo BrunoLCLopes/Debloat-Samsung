@@ -12,4 +12,4 @@ A integração do Samsung Dex/Samsung Phone com o Windows 10 será desativada.
 
 Nota: O aplicativo "Device Care" da empresa Qihoo 360 pode ser capaz de enviar dados para domínios chineses via HTTP . Se você deseja desativar este aplicativo, remova a #linha correspondente localizada na parte inferior do arquivo commands.txt .
 
-⚠️Pesquise cada pacote antes de executar o comando para desativá-lo. Alguns aplicativos têm dependências ocultas.
+⚠️Pesquise cada pacote antes de executar o comando para desativá-lo. Alguns aplicativos têm dependências ocultas. (Fiz o Mesmo Com Os novos aplicativos a serem desistalados)
