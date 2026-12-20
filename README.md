@@ -12,6 +12,8 @@ slk, nao da pra ficar atualizando toda vez que vou formartar nao, entao vou tent
 
 <img width="641" height="363" alt="Captura de tela 2026-12-20 094905" src="https://github.com/user-attachments/assets/d99a99ad-c3dc-449e-ac8d-c4049bb1e98a" />
 
+4- E agora você apenas copia e cola todos os comandos que estão no arquivos de texto ["commands.txt"](https://github.com/BrunoLCLopes/Debloat-Samsung/blob/main/commands.txt)
+
 Como Sempre, deixei tudo mastigado, apenas executar e ser feliz com seu SAMSUNG deblotado
 
 
